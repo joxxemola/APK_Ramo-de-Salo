@@ -1,0 +1,18 @@
+RAMO PARA SALO — app de Android
+================================
+
+COMPILAR CON GITHUB (sin Android Studio)
+1. Crea un repositorio nuevo en https://github.com
+2. Sube el contenido de esta carpeta (app, gradle, gradlew, settings.gradle.kts, etc.).
+3. Pestaña "Actions" > "set up a workflow yourself": pega el contenido de
+   .github/workflows/build-apk.yml (también está en el chat), llámalo build-apk.yml y haz "Commit changes".
+4. Espera 3-6 minutos. En la ejecución, baja hasta "Artifacts" y descarga "RamoParaSalo-apk".
+   Adentro está app-debug.apk.
+
+INSTALAR EN EL CELULAR
+Enviar el APK, abrirlo y permitir "instalar apps de orígenes desconocidos".
+
+CAMBIAR ALGO
+- Página: app/src/main/assets/index.html
+- Nombre de la app: app/src/main/res/values/strings.xml
+- Ícono: app/src/main/res/drawable/ic_launcher_foreground.xml
